@@ -1,0 +1,3 @@
+Welcome to the enbiphone06 wiki!
+
+These pages contain some TR and ENG lang project notes...

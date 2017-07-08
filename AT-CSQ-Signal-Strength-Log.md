@@ -1,5 +1,5 @@
 ////////////////////////
-<device at livingroom>
+**device at livingroom, 08/Jul/2017**
 
 `Welcome to minicom 2.7
 

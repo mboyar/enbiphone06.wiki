@@ -1,0 +1,3 @@
+...will be here
+
+* both of modem and zero have BT, test both of them, but use one of them...

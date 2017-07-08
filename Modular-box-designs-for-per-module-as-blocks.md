@@ -5,3 +5,4 @@
 * module boxes can contain Lego spans/pins
 * sim slot can be reachangble from outside of its own block
 * aluminium papers can be wrap blocks
+* call Hasan Kara

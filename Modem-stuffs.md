@@ -1,5 +1,7 @@
-////////////////////////
-**device at livingroom, 08/Jul/2017**
+////////////////////////  
+#### Signal strentgh
+
+__(device at livingroom, 08/Jul/2017)__
 
 `Welcome to minicom 2.7
 
@@ -14,10 +16,10 @@ OK
 at+csq
 +CSQ: 9,0
 
-OK`
-////////////////////////
+OK`  
+////////////////////////  
 
-GPIO reset
+#### GPIO reset
 
 `pi@rpi0w:~ $ gpio -g mode 25 out`
 
@@ -26,3 +28,20 @@ GPIO reset
 [http://sixfab.com/product/gsmgprs-shield/](http://sixfab.com/product/gsmgprs-shield/)
 
 [http://sixfab.com/updated-tutorial-2-make-a-ppp-internet-connection-with-sixfab-gprs-shield-on-raspberry-pi/](http://sixfab.com/updated-tutorial-2-make-a-ppp-internet-connection-with-sixfab-gprs-shield-on-raspberry-pi/)
+
+////////////////////////  
+
+#### Timesys gsm package list from beaglexm as reference: 
+```
+#
+# Telephony
+#
+# TSWO_SOFTWARE_asterisk is not set
+# TSWO_SOFTWARE_libpri is not set
+# TSWO_SOFTWARE_libss7 is not set
+# TSWO_SOFTWARE_ofono is not set
+# TSWO_SOFTWARE_opal is not set
+# TSWO_SOFTWARE_ser is not set
+# TSWO_SOFTWARE_yate is not set
+```
+////////////////////////  

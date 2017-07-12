@@ -48,3 +48,8 @@ OK
 # TSWO_SOFTWARE_yate is not set
 ```
 ////////////////////////  
+
+[M66 datasheet](http://www.eddywireless.com/yahoo_site_admin/assets/docs/Quectel_Manual/M66/Common_files/GSM_ATC_Application_Notes_V1.1.pdf)
+To get voice from headset through sixfab's audio jack
+>AT+QAUDCH=1 // Swap the audio channels, <n>=1 indicates switching to auxiliary channel (headset channel)  
+>OK

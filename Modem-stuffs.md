@@ -1,4 +1,5 @@
-////////////////////////  
+***
+  
 #### Signal strentgh
 
 _(deviceat livingroom, 08/Jul/2017)_
@@ -20,7 +21,8 @@ at+csq
 
 OK
 ```
-////////////////////////  
+
+***
 
 #### GPIO reset
 
@@ -32,7 +34,7 @@ OK
 
 [http://sixfab.com/updated-tutorial-2-make-a-ppp-internet-connection-with-sixfab-gprs-shield-on-raspberry-pi/](http://sixfab.com/updated-tutorial-2-make-a-ppp-internet-connection-with-sixfab-gprs-shield-on-raspberry-pi/)
 
-////////////////////////  
+***
 
 #### Timesys gsm package list from beaglexm as reference: 
 ```
@@ -47,9 +49,11 @@ OK
 # TSWO_SOFTWARE_ser is not set
 # TSWO_SOFTWARE_yate is not set
 ```
-////////////////////////  
+***
 
 [M66 datasheet](http://www.eddywireless.com/yahoo_site_admin/assets/docs/Quectel_Manual/M66/Common_files/GSM_ATC_Application_Notes_V1.1.pdf)
 To get voice from headset through sixfab's audio jack
 >AT+QAUDCH=1 // Swap the audio channels, <n>=1 indicates switching to auxiliary channel (headset channel)  
 >OK
+
+***

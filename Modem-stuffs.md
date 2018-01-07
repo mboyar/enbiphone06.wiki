@@ -70,6 +70,8 @@ Revision: M66FAR01A08BT
 AT+GSN
 ****2502840****
 ~~~
+
+***
 |||
 |-|-|
 AT command | Description
@@ -80,3 +82,29 @@ AT&V       | Display current settings
 AT+GSN     | Query IMEI
 AT+QCCID   | Query CCID
 AT+CIMI    | Query IMSI
+
+***
+
+#### SIM PIN
+|||
+|-|-|
+AT | command Description
+AT+CLCK | Lock function
+AT+CPIN | Query the status of PIN or enter PIN
+AT+CPWD | Change password
+
+~~~
+AT+CPIN=3206
++CPIN: READY
+
+OK
+
+Call Ready
+
+SMS Ready
+
+AT+CLCK="SC",0,"3206"  
+OK
+
+~~~
+

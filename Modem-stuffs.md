@@ -57,3 +57,26 @@ To get voice from headset through sixfab's audio jack
 >OK
 
 ***
+~~~
+ATI
+Quectel_Ltd
+Quectel_M66
+Revision: M66FAR01A08BT
+~~~
+
+#### IMEI
+
+~~~
+AT+GSN
+****2502840****
+~~~
+|||
+|-|-|
+AT command | Description
+ATI        | Query version information
+AT&F       | Restore to factory settings
+AT&W       | Save current settings
+AT&V       | Display current settings
+AT+GSN     | Query IMEI
+AT+QCCID   | Query CCID
+AT+CIMI    | Query IMSI
